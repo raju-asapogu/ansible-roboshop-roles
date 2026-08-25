@@ -1,12 +1,12 @@
 MONGODB_HOST: mongodb-{{ env }}.devops86s.online   # mongodb-dev.devops86s.online
 REDIS_HOST: redis-{{ env }}.devops86s.online
-CATALOGUE_HOST: catalogue-{{ env }}.devops86s.online
-CART_HOST: cart-{{ env }}.devops86s.online
-USER_HOST: user-{{ env }}.devops86s.online
+CATALOGUE_HOST: catalogue.backend-alb-{{ env }}.devops86s.online
+CART_HOST: cart.backend-alb-{{ env }}.devops86s.online
+USER_HOST: user.backend-alb-{{ env }}.devops86s.online
 RABBITMQ_HOST: rabbitmq-{{ env }}.devops86s.online
 MYSQL_HOST: mysql-{{ env }}.devops86s.online
-SHIPPING_HOST: shipping-{{ env }}.devops86s.online
-PAYMENT_HOST: payment-{{ env }}.devops86s.online
+SHIPPING_HOST: shipping.backend-alb-{{ env }}.devops86s.online
+PAYMENT_HOST: payment.backend-alb-{{ env }}.devops86s.online
 
 
 # {{ env }}.devops86s.online
